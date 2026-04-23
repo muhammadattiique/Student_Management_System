@@ -1,0 +1,2 @@
+6			Arts			Science			Maths			English
+7			Coding			Maths			PST			Urdu
